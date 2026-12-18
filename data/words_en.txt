@@ -1,0 +1,10 @@
+hello	100
+help	95
+water	90
+please	85
+thank	80
+yes	75
+no	70
+need	65
+rest	60
+comfortable	55

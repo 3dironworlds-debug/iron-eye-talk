@@ -1,0 +1,10 @@
+.venv/
+runtime/
+package-cache/
+BuildLogs/
+config/
+__pycache__/
+*.pyc
+data/learned*.tsv
+.env*
+*.log

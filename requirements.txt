@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+pyperclip==1.11.0
+Pillow==11.1.0
+mediapipe==0.10.21
+jax==0.4.35
+jaxlib==0.4.35
+scipy==1.15.3
